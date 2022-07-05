@@ -1,9 +1,9 @@
 ### GitHub Command Line  
-> `git init ` 
-> `git add .   `
-> `git commit -m "first commit"  `
-> `git remote add origin https://github.com/GCCodingLAB/Python.git  `
-> `git push origin master `
+> `git init` #초기화  
+> `git add .` #모든 파일 추가  
+> `git commit -m "first commit"` #히스토리 생성  
+> `git remote add origin https://github.com/GCCodingLAB/Python.git` #연결고리 생성  
+> `git push origin master` #보내기  
 
 
 ### 에러 발생시  
